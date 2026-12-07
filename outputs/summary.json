@@ -1,0 +1,36 @@
+{
+  "rows": 768,
+  "columns": 10,
+  "missing": 0,
+  "duplicates": 0,
+  "geometry_groups": 12,
+  "surface_identity_max_error": 0.0,
+  "sha256": "62a9f8f9edf37b848005eef4a82388b6a20a74707d97eb36030a616ede75d629",
+  "main_features": [
+    "X1",
+    "X3",
+    "X4",
+    "X5",
+    "X7"
+  ],
+  "rank_X": 5,
+  "rank_Y": 2,
+  "canonical_correlations": [
+    0.9571033243038699,
+    0.3290890213884362
+  ],
+  "redundancy_X_from_Y": 0.46292674375540066,
+  "redundancy_Y_from_X": 0.9014080859520606,
+  "geometry_permutation": {
+    "unit": "geometry_mean",
+    "n": 12,
+    "rho1": 0.9653084944926721,
+    "rho2": 0.55269789280233,
+    "wilks": 0.047352377181333616,
+    "permutations": 1999,
+    "p_global_wilks": 0.0055,
+    "p_max_root": 0.005
+  },
+  "bootstrap_replicates": 200,
+  "validation_folds": 12
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/raw/*.csv
+outputs/tables/canonical_scores.csv
+outputs/tables/geometry_predictions.csv
+outputs/tables/geometry_manifest.csv
+outputs/tables/example_row0.csv
